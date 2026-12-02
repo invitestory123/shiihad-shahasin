@@ -87,6 +87,11 @@ window.WEDDING_DATA = {
     countdown: true,
   },
 
+  music: {
+    enabled: true,
+    label: "Piano",
+  },
+
   images: {
     couple: "./editable/assets/layer-couple.png",
     background: "./editable/assets/layer-01-background.png",

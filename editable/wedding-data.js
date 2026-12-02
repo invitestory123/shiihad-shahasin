@@ -43,7 +43,7 @@ window.WEDDING_DATA = {
     dateISO: "2026-12-21T16:00:00+05:30",
     endISO: "2026-12-21T20:00:00+05:30",
     dateLabel: "Monday, 21st December 2026",
-    timeLabel: "Wedding Reception · 4:00 PM to 8:00 PM",
+    timeLabel: "Reception · 4:00 PM – 8:00 PM",
   },
 
   venue: {
